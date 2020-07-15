@@ -1,0 +1,21 @@
+
+=== P4 ===
+ldsçkfdlçksdflkalçskf
+
+
+
+Compilado de links referentes a linguagem P4
+
+== Documentação em gera ==
+* [https://github.com/p4lang Github P4 Language]
+* [https://p4.org/p4-spec/docs/P4-16-v1.2.0.html P4 16 Languagem Specification] 
+* [https://github.com/p4lang/tutorials/blob/master/p4-cheat-sheet.pdf Principais Resumão - Cheat Sheet]
+
+
+== Exemplos ==
+
+== Exemplos Netronome ==
+* [https://github.com/open-nfpsw/P4-16_INT P4 16 INT] : this repository contains the P4 source code and configuration files to demonstrate the use of P4 Inband Network Telemetry on Netronome SmartNICs.
+* [https://github.com/mcnevesinf/p4box/blob/master/experiments/dynamic/apps/ddos/ddosd.p4 DDOS P4Box]: Código adaptado para Netronome com exemplo de uso de '''registradores''', '''timestamp''' e '''hash'''.
+
+[[Categoria: P4]]
